@@ -92,15 +92,13 @@ I believe in learning by building, and I enjoy working in teams on innovation ch
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ruhulamin18&theme=tokyonight" width="100%"/>
 
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ruhulamin18&theme=tokyonight" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ruhulamin18&theme=tokyonight" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruhulamin18&theme=tokyonight" width="32%"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=ruhulamin18&theme=tokyonight&hide_border=true&ring=00E0FF&fire=00E0FF&currStreakLabel=00E0FF" width="70%"/>
+<table width="100%">
+<tr>
+<td width="33.33%" align="center" valign="middle"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ruhulamin18&theme=tokyonight" width="100%"/></td>
+<td width="33.33%" align="center" valign="middle"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ruhulamin18&theme=tokyonight" width="100%"/></td>
+<td width="33.33%" align="center" valign="middle"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruhulamin18&theme=tokyonight" width="100%"/></td>
+</tr>
+</table>
 
 </div>
 
